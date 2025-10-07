@@ -27,13 +27,13 @@ print(f"Testing backend at: {BASE_URL}")
 # Test data
 TEST_USER_1 = {
     "email": "alice.johnson@eventhub.com",
-    "password": "SecurePass123!",
+    "password": "SecurePass123",
     "name": "Alice Johnson"
 }
 
 TEST_USER_2 = {
     "email": "bob.smith@eventhub.com", 
-    "password": "MyPassword456!",
+    "password": "MyPassword456",
     "name": "Bob Smith"
 }
 
